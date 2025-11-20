@@ -1,0 +1,158 @@
+/* src/styles/course.css */
+.course-hero {
+  background-color: #1c1d1f;
+  color: white;
+  padding: 40px 0;
+}
+
+.course-hero-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.course-info h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.course-description {
+  font-size: 18px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.course-meta {
+  margin-bottom: 20px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.rating-value {
+  color: #f3ca8c;
+  font-weight: 700;
+}
+
+.stars {
+  color: #f3ca8c;
+}
+
+.reviews {
+  color: #cec0fc;
+}
+
+.instructor {
+  color: #cec0fc;
+}
+
+.purchase-card {
+  background: white;
+  color: #1c1d1f;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.purchase-card img {
+  width: 100%;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.price-section {
+  margin-bottom: 16px;
+}
+
+.current-price {
+  font-size: 32px;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.original-price {
+  font-size: 16px;
+  color: #6a6f73;
+  text-decoration: line-through;
+}
+
+.add-to-cart, .buy-now {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.guarantee {
+  text-align: center;
+  font-size: 14px;
+  color: #6a6f73;
+  margin-top: 16px;
+}
+
+.course-details {
+  padding: 60px 0;
+  background-color: #f7f9fa;
+}
+
+.details-grid {
+  display: grid;
+  gap: 40px;
+}
+
+.what-youll-learn, .course-content {
+  background: white;
+  padding: 32px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.what-youll-learn h2, .course-content h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.what-youll-learn ul {
+  list-style: none;
+  padding: 0;
+}
+
+.what-youll-learn li {
+  padding: 8px 0;
+  position: relative;
+  padding-left: 24px;
+}
+
+.what-youll-learn li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #1c1d1f;
+  font-weight: bold;
+}
+
+.content-section {
+  padding: 16px 0;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.content-section:last-child {
+  border-bottom: none;
+}
+
+.content-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.content-section span {
+  font-size: 14px;
+  color: #6a6f73;
+}

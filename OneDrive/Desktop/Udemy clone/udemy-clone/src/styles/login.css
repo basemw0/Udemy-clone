@@ -1,0 +1,76 @@
+/* src/styles/login.css */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  padding: 40px 20px;
+  background-color: #f7f9fa;
+}
+
+.login-container {
+  background: white;
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-header h2 {
+  font-size: 24px;
+  color: #1c1d1f;
+  font-weight: 700;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #1c1d1f;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #1c1d1f;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #5624d0;
+}
+
+.login-btn {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.login-footer {
+  text-align: center;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: #5624d0;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.toggle-btn:hover {
+  color: #8710d8;
+}
